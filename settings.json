@@ -1,0 +1,311 @@
+{
+    "workbench.editor.empty.hint": "hidden",
+    "workbench.startupEditor": "none",
+    "workbench.iconTheme": "vscode-jetbrains-icon-theme-2023-dark",
+    "editor.fontLigatures": false,
+    "editor.fontFamily": "'Hack', monospace",
+    "workbench.colorTheme": "Visual Studio Dark - C++",
+    "workbench.colorCustomizations": {
+        "[Visual Studio Dark - C++]": {
+            "editor.background": "#222222"
+        }
+    },
+    "editor.tokenColorCustomizations": {
+        "[Visual Studio Dark - C++]": {
+            "textMateRules": [
+                {
+                    "scope": "punctuation.terminator.statement.c",
+                    "settings": { "foreground": "#FFFFFF" }
+                },
+                {
+                    "scope": "punctuation.separator.delimiter.c",
+                    "settings": { "foreground": "#FFFFFF" }
+                },
+                {
+                    "scope": "keyword.operator.c",
+                    "settings": { "foreground": "#FFFFFF" }
+                },
+                {
+                    "scope": "keyword.operator.assignment.c",
+                    "settings": { "foreground": "#FFFFFF" }
+                },
+                {
+                    "scope": "keyword.operator.comparison.c",
+                    "settings": { "foreground": "#FFFFFF" }
+                },
+                {
+                    "scope": "punctuation.separator.pointer-access.c",
+                    "settings": { "foreground": "#FFFFFF" }
+                },
+                {
+                    "scope": "punctuation.separator.dot-access.c",
+                    "settings": { "foreground": "#FFFFFF" }
+                },
+                {
+                    "scope": "keyword.operator.increment.c",
+                    "settings": { "foreground": "#FFFFFF" }
+                },
+                {
+                    "scope": "keyword.operator.decrement.c",
+                    "settings": { "foreground": "#FFFFFF" }
+                },
+                {
+                    "scope": "storage.modifier.pointer.cpp",
+                    "settings": { "foreground": "#FFFFFF" }
+                },
+                {
+                    "scope": "punctuation.terminator.statement.cpp",
+                    "settings": { "foreground": "#FFFFFF" }
+                },
+                {
+                    "scope": "punctuation.separator.delimiter.comma.cpp",
+                    "settings": { "foreground": "#FFFFFF" }
+                },
+                {
+                    "scope": "keyword.operator.logical.c",
+                    "settings": { "foreground": "#FFFFFF" }
+                },
+                {
+                    "scope": "keyword.control.directive.define.cpp",
+                    "settings": { "foreground": "#FF0000" }
+                }, 
+                {
+                    "scope": "keyword.control.directive.endif.cpp",
+                    "settings": { "foreground": "#FF0000" }
+                }, 
+                {
+                    "scope": "entity.name.function.preprocessor.cpp",
+                    "settings": { "foreground": "#FF0000" }
+                }, 
+                {
+                    "scope": "string.quoted.double.include.cpp",
+                    "settings": { "foreground": "#FF0000" }
+                }, 
+                {
+                    "scope": "keyword.control.directive.conditional.ifndef.cpp",
+                    "settings": { "foreground": "#FF0000" }
+                }, 
+                {
+                    "scope": "keyword.control.directive.include.cpp",
+                    "settings": { "foreground": "#FF0000" }
+                },    
+                {
+                    "scope": "keyword.control.directive.include.c",
+                    "settings": { "foreground": "#FF0000" }
+                },
+                {
+                    "scope": "keyword.control.directive.define.c",
+                    "settings": { "foreground": "#FF0000" }
+                },
+                {
+                    "scope": "keyword.control.directive.define.c",
+                    "settings": { "foreground": "#FF0000" }
+                },
+                {
+                    "scope": "keyword.control.directive.undef.c",
+                    "settings": { "foreground": "#FF0000" }
+                },
+                {
+                    "scope": "keyword.control.directive.conditional.c",
+                    "settings": { "foreground": "#FF0000" }
+                },
+                {
+                    "scope": "punctuation.definition.directive.cpp",
+                    "settings": { "foreground": "#FF0000" }
+                },
+                {
+                    "scope": "punctuation.definition.directive.c",
+                    "settings": { "foreground": "#FF0000" }
+                },
+                {
+                    "scope": "entity.name.function.definition.cpp",
+                    "settings": { "foreground": "#5483df" }
+                },
+                {
+                    "scope": "entity.name.function.c",
+                    "settings": { "foreground": "#5483df" }
+                },
+                {
+                    "scope": "entity.name.function.preprocessor.c",
+                    "settings": { "foreground": "#5483df" }
+                },
+                {
+                    "scope": "string.quoted.double.c",
+                    "settings": { "foreground": "#00FFFF" }
+                },
+                {
+                    "scope": "string.quoted.single.c",
+                    "settings": { "foreground": "#00FFFF" }
+                },
+                {
+                    "scope": "constant.character.escape.c",
+                    "settings": { "foreground": "#00FFFF" }
+                },
+                {
+                    "scope": "punctuation.definition.string.begin.c",
+                    "settings": { "foreground": "#00FFFF" }
+                },
+                {
+                    "scope": "punctuation.definition.string.end.c",
+                    "settings": { "foreground": "#00FFFF" }
+                },
+                {
+                    "scope": "string.quoted.other.lt-gt.include.cpp",
+                    "settings": { "foreground": "#00FFFF" }
+                },
+                {
+                    "scope": "string.quoted.other.lt-gt.include.c",
+                    "settings": { "foreground": "#00FFFF" }
+                },
+                {
+                    "scope": "string.quoted.double.include.cpp",
+                    "settings": { "foreground": "#00FFFF" }
+                },	
+                {
+                    "scope": "string.quoted.double.include.c",
+                    "settings": { "foreground": "#00FFFF" }
+                },
+                {
+                    "scope": "punctuation.definition.string.begin.cpp",
+                    "settings": { "foreground": "#00FFFF" }
+                },
+                {
+                    "scope": "punctuation.definition.string.end.cpp",
+                    "settings": { "foreground": "#00FFFF" }
+                },
+                {
+                    "scope": "keyword.control.switch.c",
+                    "settings": { "foreground": "#AAAAAA" }
+                },
+                {
+                    "scope": "keyword.control.case.c",
+                    "settings": { "foreground": "#AAAAAA" }
+                },
+                {
+                    "scope": "keyword.control.default.c",
+                    "settings": { "foreground": "#AAAAAA" }
+                },
+                {
+                    "scope": "entity.name.type.parameter.cpp",
+                    "settings": { "foreground": "#AAAAAA" }
+                },
+                {
+                    "scope": "storage.type.built-in.primitive.cpp",
+                    "settings": { "foreground": "#AAAAAA" }
+                },
+                {
+                    "scope": "storage.type.built-in.primitive.c",
+                    "settings": { "foreground": "#AAAAAA" }
+                },
+                {
+                    "scope": "storage.modifier.c",
+                    "settings": { "foreground": "#AAAAAA" }
+                },
+                {
+                    "scope": "storage.type.built-in.cpp",
+                    "settings": { "foreground": "#AAAAAA" }
+                },
+                {
+                    "scope": "storage.type.built-in.c",
+                    "settings": { "foreground": "#AAAAAA" }
+                },
+                {
+                    "scope": "keyword.control.c",
+                    "settings": { "foreground": "#AAAAAA" }
+                },
+                {
+                    "scope": "entity.name.type.cpp",
+                    "settings": { "foreground": "#AAAAAA" }
+                },
+                {
+                    "scope": "keyword.other.typedef.cpp",
+                    "settings": { "foreground": "#AAAAAA" }
+                },
+                {
+                    "scope": "storage.type.struct.cpp",
+                    "settings": { "foreground": "#AAAAAA" }
+                },
+                {
+                    "scope": "storage.type.enum.cpp",
+                    "settings": { "foreground": "#AAAAAA" }
+                },
+                {
+                    "scope": "storage.modifier.specifier.const.cpp",
+                    "settings": { "foreground": "#AAAAAA" }
+                },
+                {
+                    "scope": "keyword.operator.sizeof.c",
+                    "settings": { "foreground": "#AAAAAA" }
+                },
+                {
+                    "scope": "keyword.other.unit.suffix.integer.c",
+                    "settings": { "foreground": "#AAAAAA" }
+                },
+                {
+                    "scope": "source.c",
+                    "settings": { "foreground": "#AAAAAA" }
+                },
+                {
+                    "scope": "entity.name.type.alias.cpp",
+                    "settings": { "foreground": "#F8C84C" }
+                },
+                {
+                    "scope": "variable.other",
+                    "settings": { "foreground": "#F8C84C" }
+                },
+                {
+                    "scope": "variable.parameter.cpp",
+                    "settings": { "foreground": "#F8C84C" }
+                },
+                {
+                    "scope": "variable.parameter.probably.c",
+                    "settings": { "foreground": "#F8C84C" }
+                },
+                {
+                    "scope": "variable.other.object.access.c",
+                    "settings": { "foreground": "#F8C84C" }
+                },
+                {
+                    "scope": "meta.block.c",
+                    "settings": { "foreground": "#F8C84C" }
+                },
+                {
+                    "scope": "variable.other.enummember.cpp",
+                    "settings": { "foreground": "#F8C84C" }
+                },
+                {
+                    "scope": "constant.other.placeholder.c",
+                    "settings": { "foreground": "#F8C84C" }
+                },
+                {
+                    "scope": "entity.name.function.preprocessor.cpp",
+                    "settings": { "foreground": "#F8C84C" }
+                },
+                {
+                    "scope": "meta.function.definition.parameters.c",
+                    "settings": { "foreground": "#F8C84C" }
+                },
+                {
+                    "scope": "variable.other.declare.cpp",
+                    "settings": { "foreground": "#9acf15" }
+                },
+                {
+                    "scope": "variable.other.member.c",
+                    "settings": { "foreground": "#9acf15" }
+                },
+                {
+                    "scope": "constant.language.c",
+                    "settings": { "foreground": "#c5a9f0" }
+                },
+                {
+                    "scope": "constant.numeric.decimal.cpp",
+                    "settings": { "foreground": "#c5a9f0" }
+                },
+                {
+                    "scope": "constant.numeric.decimal.c",
+                    "settings": { "foreground": "#c5a9f0" }
+                }
+            ]
+        }
+    }
+}
